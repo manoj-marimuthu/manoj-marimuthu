@@ -1,7 +1,4 @@
-## Hello
+## I'm Manoj
 
-My name is Manoj.
-<hr/>
-<p>
-  Currently learning about security and ethical hacking.
-</p>
+I am a 20 year old programmer from India and I primarily work <br/>
+on Systems and Security. I also occasionally work on web development.
