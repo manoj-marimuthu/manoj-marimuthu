@@ -1,4 +1,5 @@
 ## I'm Manoj
 
-I am a 20 year old programmer from India and I primarily work <br/>
-on Systems and Security.
+I like understanding abstractions.
+
+I'm currently working on Deep learning and specifically language models.
