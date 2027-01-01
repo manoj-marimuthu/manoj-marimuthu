@@ -1,3 +1,3 @@
-## I'm Manoj
+## Hi, I'm Manoj.
 
-I like to gradient-descent on neural networks.
+I like to gradient-descent.
